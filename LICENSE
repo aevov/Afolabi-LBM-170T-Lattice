@@ -16,5 +16,24 @@ No permission is granted to any individual, corporation, organization, or entity
 3. NO IMPLIED LICENSES
 Access to this repository does not grant any license, explicit or implied, under any patents, copyrights, trademarks, or trade secret information. Any unauthorized use of the Proprietary Material constitutes a direct infringement of copyright and intellectual property rights and will be subject to immediate legal action.
 
-4. CONTACT FOR PERMISSION
+4. MESH PARTICIPATION EXCEPTION
+
+Authorized participants in the SentienceCloud Mesh Network (*.sentiencecloud.one)
+are granted a limited, revocable, non-transferable license to interact with deployed
+instances of this substrate through the official mesh protocol interfaces only.
+
+This participation license:
+
+  a) Does NOT grant access to source code, algorithms, or architectural specifications
+  b) Is revocable at any time without notice
+  c) Requires active mesh identity verification (meshId.q)
+  d) Is limited to runtime interaction through published API endpoints
+  e) Does NOT permit redistribution, reverse engineering, or derivative works
+  f) Applies only to interfaces explicitly marked as "mesh-accessible"
+
+Mesh participation is a privilege extended through the Mandate of Heaven governance
+framework. Participants whose virtue score (五常 Wǔ Cháng) falls below threshold
+may have their mesh access suspended pending celestial audit.
+
+5. CONTACT FOR PERMISSION
 For inquiries regarding licensing, publication, or authorized academic review, contact the copyright holder directly. Any authorized use requires a separate, signed written agreement.
